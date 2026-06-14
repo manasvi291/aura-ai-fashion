@@ -2,22 +2,22 @@
 
 ### Your Personal AI Stylist for the Digital Wardrobe
 
-Aura AI Fashion is a full-stack AI-powered fashion assistant that transforms any inspirational image into a personalized, actionable style guide — complete with outfit vibe analysis, color recommendations, skin-tone compatibility, and direct shopping links to Indian e-commerce platforms (Myntra & Ajio).
+Aura AI Fashion is a full-stack AI-powered fashion assistant that transforms any inspirational image into a personalized, actionable style guide - complete with outfit vibe analysis, color recommendations, skin-tone compatibility and direct shopping links to Indian e-commerce platforms (Myntra & Ajio).
 
 ---
 
 ## ✨ Features
 
-- **Style/Vibe Classification** — Detects fashion category (Streetwear, Formal Business, Athleisure, Traditional Indian, Y2K Vintage) using a deep learning model
-- **Color Analysis** — Extracts the dominant color from an outfit and maps it to a human-readable color name
-- **Skin Tone Estimation** — Samples the uploaded image to classify skin tone (Fair, Medium, Tan, Deep) for compatibility-aware suggestions
-- **Smart Recommendations** — Suggests complementary colors and accessories based on gender and detected style
-- **Precision Shopping Links** — Auto-generates direct search links to Myntra and Ajio based on the analysis
-- **Responsive UI** — Clean, modern interface built with Next.js and Tailwind CSS
+- **Style/Vibe Classification** - Detects fashion category (Streetwear, Formal Business, Athleisure, Traditional Indian, Y2K Vintage) using a deep learning model
+- **Color Analysis** - Extracts the dominant color from an outfit and maps it to a human-readable color name
+- **Skin Tone Estimation** - Samples the uploaded image to classify skin tone (Fair, Medium, Tan, Deep) for compatibility-aware suggestions
+- **Smart Recommendations** - Suggests complementary colors and accessories based on gender and detected style
+- **Precision Shopping Links** - Auto-generates direct search links to Myntra and Ajio based on the analysis
+- **Responsive UI** - Clean, modern interface built with Next.js and Tailwind CSS
 
 ---
 
-🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -29,20 +29,20 @@ Aura AI Fashion is a full-stack AI-powered fashion assistant that transforms any
 
 ---
 
-⚙️ How It Works
+## ⚙️ How It Works
 
-1. **Upload** — User uploads a fashion photo via the Style Analyzer page
-2. **Preprocessing** — Image is resized and normalized to 224×224 px for MobileNetV2
-3. **Vibe Classification** — MobileNetV2 predicts the style category via a custom label-mapping layer
-4. **Color Extraction** — PIL extracts the dominant hex color and resolves it to a color name
-5. **Skin Tone Analysis** — Central pixel sampling estimates skin tone compatibility
-6. **Recommendations** — A logic-based suggestion engine returns complementary colors, accessories, and styling tips
-7. **Shopping Links** — Precision search URLs are generated for Myntra and Ajio
-8. **Results Display** — Frontend renders a complete, visually rich analysis card
+1. **Upload** - User uploads a fashion photo via the Style Analyzer page
+2. **Preprocessing** - Image is resized and normalized to 224×224 px for MobileNetV2
+3. **Vibe Classification** - MobileNetV2 predicts the style category via a custom label-mapping layer
+4. **Color Extraction** - PIL extracts the dominant hex color and resolves it to a color name
+5. **Skin Tone Analysis** - Central pixel sampling estimates skin tone compatibility
+6. **Recommendations** - A logic-based suggestion engine returns complementary colors, accessories, and styling tips
+7. **Shopping Links** - Precision search URLs are generated for Myntra and Ajio
+8. **Results Display** - Frontend renders a complete, visually rich analysis card
 
 ---
 
-📁 Project Structure
+## 📁 Project Structure
 
 ```
 Aura AI Fashion/
